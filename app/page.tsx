@@ -19,11 +19,11 @@ const Page = () => {
                         <li key={event.title}>
                             <EventCard {...event} />
                             </li>
-                    ))}
+                     ))}
                 </ul>
 
             </div>
-        </section>
+        </section> 
     )
 }
 export default Page
