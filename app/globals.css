@@ -252,22 +252,38 @@
   }
 
   #book-event {
-    @apply flex flex-col gap-6;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
 
-    form {
-      @apply flex flex-col gap-6;
+  #book-event form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
 
-      div {
-        @apply flex flex-col gap-2;
+  #book-event form input {
+    width: 100%;
+    background-color: #182830;
+    border-radius: 6px;
+    padding: 0.625rem 1.25rem;
+    margin-bottom: 0.75rem;
+    outline: none;
+    box-shadow: none;
+    border: 1px solid transparent;
+  }
 
-        input {
-          @apply bg-dark-200 rounded-[6px] px-5 py-2.5;
-        }
-      }
+  #book-event form input:focus,
+  #book-event form input:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+    border: 1px solid #5dded0;
+  }
+
 
       button {
         @apply bg-primary hover:bg-primary/90 w-full cursor-pointer items-center justify-center rounded-[6px] px-4 py-2.5 text-lg font-semibold text-black;
       }
-    }
-  }
+
 }
